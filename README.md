@@ -8,7 +8,7 @@
 </p>
 
 <hr>
-<h2>🔥 My Status :</h2>
+<h2>🔥 My Stats :</h2>
 
 <div align="left">
 
@@ -105,5 +105,25 @@ An interactive application that uses real-time hand gesture recognition to contr
 </table>
 
 <hr>
+<hr>
 
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhumipawar0210-cmyk&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhumipawar0210-cmyk&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=bhumipawar0210-cmyk&theme=tokyonight&hide_border=true" />
+
+</div>
+
+<hr>
 
