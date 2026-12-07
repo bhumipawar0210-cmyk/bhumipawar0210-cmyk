@@ -44,19 +44,4 @@
 </div>
 <hr>
 
-<h2 align="center">🐍 My Contribution Graph</h2>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/bhumipawar0210-cmyk/bhumipawar0210-cmyk/output/github-contribution-grid-snake-dark.svg">
-
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/bhumipawar0210-cmyk/bhumipawar0210-cmyk/output/github-contribution-grid-snake.svg">
-
-    <img alt="Contribution Snake"
-      src="https://raw.githubusercontent.com/bhumipawar0210-cmyk/bhumipawar0210-cmyk/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
-<hr>
