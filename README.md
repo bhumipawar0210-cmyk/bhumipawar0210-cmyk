@@ -1,3 +1,4 @@
+# Hey there! I'm Bhumi 👋
 <hr>
 
 <h2>🛠️ Languages and Tools :</h2>
@@ -16,6 +17,7 @@
 </div>
 
 <hr>
+
 ## 👩‍💻 About Me
 
 - 🎓 I'm a Computer Engineering student.
@@ -26,3 +28,17 @@
 - 🤝 I love learning new technologies and collaborating on innovative projects.
 - 🎯 My goal is to become a skilled Full Stack Software Developer.
 - 📍 Based in Mumbai, India.
+
+<h1 align="center">
+  Hi 👋, I'm Bhumi Pawar
+</h1>
+
+<h3 align="center">
+  Computer Engineering Student | Aspiring Full Stack Developer
+</h3>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Full+Stack+Development+Enthusiast;Building+Ideas+Into+Reality;Learning+Java+%26+Modern+Web+Technologies;Future+Software+Developer" />
+
+</div>
