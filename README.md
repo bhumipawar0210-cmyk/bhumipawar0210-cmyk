@@ -50,4 +50,60 @@
 <img alt="Contribution Snake"
   src="https://raw.githubusercontent.com/bhumipawar0210-cmyk/bhumipawar0210-cmyk/output/github-contribution-grid-snake.svg">
 
+  <h2 align="center">🚀 Featured Projects</h2>
+
+<p align="center">
+  Some of my projects that showcase my passion for development and innovation.
+</p>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+<h3>🏥 MediGuard AI</h3>
+
+<p>
+An AI-powered healthcare platform that helps users analyze symptoms and understand potential health risks.
+</p>
+
+<p><b>Tech Stack</b></p>
+
+<p>Python | FastAPI | React | SQLite</p>
+
+<a href="https://mediguard-chi.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Demo-Visit-blue?style=for-the-badge">
+</a>
+
+<a href="https://github.com/bhumipawar0210-cmyk/mediguard">
+<img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github">
+</a>
+
+</td>
+
+<td width="50%" align="center">
+
+<h3>🌸 Hand Gesture Flower Controller</h3>
+
+<p>
+An interactive application that uses real-time hand gesture recognition to control virtual flowers.
+</p>
+
+<p><b>Tech Stack</b></p>
+
+<p>HTML | CSS | JavaScript | MediaPipe</p>
+
+<a href="https://bhumipawar0210-cmyk.github.io/-A-Real-Time-Hand-Gesture-Flower-Controller/">
+<img src="https://img.shields.io/badge/Live_Demo-Visit-green?style=for-the-badge">
+</a>
+
+<a href="https://github.com/bhumipawar0210-cmyk/-A-Real-Time-Hand-Gesture-Flower-Controller">
+<img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github">
+</a>
+
+</td>
+</tr>
+</table>
+
+<hr>
+
 
