@@ -8,7 +8,7 @@
 </p>
 
 <hr>
-<h2>🔥 My Stats :</h2>
+<h2>🔥 My Status :</h2>
 
 <div align="left">
 
